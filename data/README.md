@@ -3,18 +3,19 @@
 ```text
 data/
 ├── raw/
-│   ├── speicherkataster/        46 digitised shapefiles (local only; see below)
+│   ├── speicherkataster/        46 digitised shapefiles (see below)
 │   └── borders/
 │       └── bkg_vg2500_2025-12-31/   DE_VG2500.gpkg + BKG licence terms (tracked)
 ├── reference/
-│   └── 2021/                    5 reference GeoPackages (local only) + manifest.json (tracked)
+│   └── 2021/                    5 reference GeoPackages + manifest.json
 ├── interim/                     generated: dissolved layer table (not tracked)
-└── processed/                   generated: complexes, overlaps, areas, validation (not tracked)
+├── processed/                   generated: complexes, overlaps, areas, validation (not tracked)
+└── figures/                     generated map figures: atlas/ and publication/ (tracked)
 ```
 
-## Restricted datasets
+## Geological input and reference datasets
 
-Redistribution of the Speicher-Kataster-derived data has not been cleared with BGR (see `docs/data_provenance.md`). These files must be present locally to run the workflow, and they are excluded from Git by `.gitignore`.
+These files are tracked in this private repository. Their redistribution terms have not yet been confirmed by BGR (see `docs/data_provenance.md`), so the repository must not be made public before that.
 
 ### `raw/speicherkataster/`
 

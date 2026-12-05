@@ -1,0 +1,9 @@
+# Geospatial and figure binaries: no text diffs or merges.
+*.gpkg binary
+*.shp binary
+*.shx binary
+*.dbf binary
+*.pdf binary
+*.png binary
+# Large generated vector figures: stored as text, not diffed.
+*.svg -diff

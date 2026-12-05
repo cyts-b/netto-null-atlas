@@ -119,7 +119,7 @@ The generated products are compared with the 2021 scientific reference datasets 
 **Edge cases.**
 
 - Zero-area or empty references are handled explicitly. A relative metric is 0 when both values are zero and infinite otherwise.
-- The inscribed-circle search converges to within 10⁻⁵ m, two orders of magnitude below the width threshold.
+- The inscribed-circle search converges to within 10⁻⁵ m (`WIDTH_TOLERANCE_M`), two orders of magnitude below the width threshold. This is a numerical tolerance of the search, not an acceptance criterion. The acceptance threshold is the 10⁻³ m width above (`MAX_WIDTH_M`).
 
 **Justification of the thresholds.** There are two reference scales:
 

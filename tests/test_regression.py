@@ -43,12 +43,24 @@ REF_FILES = [d["file"] for d in MANIFEST["datasets"]]
 # round-off (observed ~1e-15). The same bound as the relative area criterion is applied.
 IDENTITY_TOL = 1e-9
 
+DATA_AVAILABLE = (
+    (DATA_DIR / "raw" / "speicherkataster").is_dir()
+    and bool(MANIFEST["datasets"])
+    and all((REF / f).exists() for f in REF_FILES)
+)
+# A full scientific validation must not pass by skipping: with this variable set, absent data
+# is an error instead of a skip.
+if os.environ.get("NETTO_NULL_ATLAS_FULL_VALIDATION") == "1" and not DATA_AVAILABLE:
+    pytest.fail(
+        f"NETTO_NULL_ATLAS_FULL_VALIDATION=1 but the restricted input or reference datasets "
+        f"are missing under {DATA_DIR}",
+        pytrace=False,
+    )
+
 pytestmark = [
     pytest.mark.regression,
     pytest.mark.skipif(
-        not (DATA_DIR / "raw" / "speicherkataster").is_dir()
-        or not MANIFEST["datasets"]
-        or not all((REF / f).exists() for f in REF_FILES),
+        not DATA_AVAILABLE,
         reason="restricted Speicher-Kataster or reference datasets not available locally",
     ),
 ]

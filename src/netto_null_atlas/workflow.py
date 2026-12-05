@@ -18,6 +18,7 @@ from .sbk import build_complexes
 from .validation import PASS, DatasetComparison, compare_datasets
 
 REFERENCE_EDITION = "2021"
+BORDERS_EDITION = "bkg_vg2500_2025-12-31"
 LAYERS = "speicherkataster_layers"
 
 
@@ -49,6 +50,14 @@ class Paths:
     @property
     def processed(self) -> Path:
         return self.output_dir / "processed"
+
+    @property
+    def figures(self) -> Path:
+        return self.output_dir / "figures"
+
+    def borders_file(self) -> Path:
+        """BKG VG2500 administrative boundaries (used for maps only)."""
+        return self.data_dir / "raw" / "borders" / BORDERS_EDITION / "DE_VG2500.gpkg"
 
     def layers_file(self) -> Path:
         return self.interim / f"{LAYERS}.gpkg"

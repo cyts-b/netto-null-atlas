@@ -14,6 +14,13 @@ dependencies = [
     "shapely>=2.1",
 ]
 
+[project.optional-dependencies]
+# Map figures only; the analytical pipeline does not import these.
+viz = [
+    "cartopy>=0.24",
+    "matplotlib>=3.9",
+]
+
 [project.scripts]
 netto-null-atlas = "netto_null_atlas.cli:main"
 

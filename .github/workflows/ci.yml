@@ -1,0 +1,31 @@
+# Lint and synthetic tests. Needs no geological datasets: the regression tests, which compare
+# against the reference datasets, are deselected here and run locally (see README, "Tests").
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.12"
+      - name: Install (locked, with visualisation extra)
+        run: uv sync --locked --extra viz
+      - name: Ruff lint
+        run: uv run ruff check .
+      - name: Ruff format
+        run: uv run ruff format --check .
+      - name: Synthetic unit and plotting tests
+        run: uv run pytest -m "not regression"

@@ -8,13 +8,9 @@ build/
 .pytest_cache/
 .ruff_cache/
 
-# Generated outputs
+# Reproducible intermediate and analytical outputs (regenerate with `netto-null-atlas run`).
+# Raw inputs, reference datasets and the figures in data/figures/ are tracked.
 data/interim/*
 data/processed/*
 !data/interim/.gitkeep
 !data/processed/.gitkeep
-
-# Datasets with unresolved redistribution rights (kept locally; see data/README.md)
-data/raw/speicherkataster/*
-!data/raw/speicherkataster/README.md
-data/reference/2021/*.gpkg

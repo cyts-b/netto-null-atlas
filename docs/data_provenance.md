@@ -62,21 +62,23 @@ The geometries were not modified when the CRS was declared.
   - Source: <https://daten.gdz.bkg.bund.de/produkte/vg/vg2500/aktuell/vg2500_12-31.utm32s.gpkg.zip>, downloaded 2026-12-05.
   - Download zip MD5: `fc1f229ee475f4c74251b3074524243c`, verified against BKG's published checksum.
   - Extracted `DE_VG2500.gpkg` SHA-256: `9cdbf4496c3ec3437e4d944e79ca059352e98b57048c9850494e4c8ba4287ca2`.
-- **Usage:** the layer `vg2500_sta` with `GF = 9` is the national land area. It is used only for map display, after reprojection to EPSG:31467; it is not used in the analysis.
+- **Usage:** maps only, after reprojection to the display CRS (EPSG:31467 by default); not used in the analysis.
+  - The layer `vg2500_sta` with `GF = 9` is the national land area.
+  - Lines of `vg2500_li` with `AGZ = 2` are the state boundaries.
 - **Licence:** Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0). The terms are in `nutzungsbedingungen_vg2500.pdf`.
 - **Required attribution:**
 
   > © BKG (2025) dl-de/by-2-0, Datenquellen: https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_vg_nuts.pdf
 
   - On web pages, link "BKG" to <https://www.bkg.bund.de> and "dl-de/by-2-0" to <https://www.govdata.de/dl-de/by-2-0>.
-  - Add "Daten verändert" where reprojected or selected data are shown.
+  - Add a modification notice ("Daten verändert") where reprojected or selected data are shown. The figures of this package use the English wording "data modified"; see `docs/figures.md`.
 
 ## 5. Availability and licensing status
 
 | Item | Status |
 |---|---|
-| Digitised Speicher-Kataster shapefiles | **Not redistributable until BGR confirms.** They are derived from copyrighted BGR publication and map content. Kept locally and excluded from Git |
-| Reference GeoPackages and generated outputs | Inherit the status of the shapefiles. Kept locally and excluded from Git. Intended to be tracked in Git once redistribution is confirmed |
-| `data/reference/2021/manifest.json` | Checksums and summary metrics; tracked in Git |
+| Digitised Speicher-Kataster shapefiles | Derived from copyrighted BGR publication and map content; redistribution terms not yet confirmed by BGR. Tracked in this private repository |
+| Reference GeoPackages, generated outputs and figures | Inherit the status of the shapefiles. Reference GeoPackages and figures are tracked in this private repository |
+| `data/reference/2021/manifest.json` | Checksums and summary metrics; tracked |
 | BKG VG2500 | Open licence (dl-de/by-2-0); tracked in Git with attribution |
 | Software | No licence applied yet. MIT is intended, pending confirmation of ownership and release rights by GFZ Helmholtz Centre for Geosciences |

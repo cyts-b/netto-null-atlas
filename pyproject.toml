@@ -1,0 +1,46 @@
+[project]
+name = "netto-null-atlas"
+version = "0.1.0"
+description = "Storage-barrier complexes for underground gas storage in Germany, derived from the BGR Speicher-Kataster"
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [{ name = "Christopher Yeates" }]
+dependencies = [
+    "geopandas>=1.1",
+    "numpy>=2.2",
+    "pandas>=2.2",
+    "pyogrio>=0.11",
+    "pyproj>=3.7",
+    "shapely>=2.1",
+]
+
+[project.scripts]
+netto-null-atlas = "netto_null_atlas.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4",
+    "ruff>=0.12",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "docs", "README.md", "pyproject.toml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+filterwarnings = ["ignore:'crs' was not provided:UserWarning"]
+markers = ["regression: comparison against the scientific reference datasets (requires local data)"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "NPY", "PTH", "RUF"]
+# Mathematical notation (∪, ∩, ×, ≥) is used deliberately in docstrings and comments.
+ignore = ["RUF001", "RUF002", "RUF003"]

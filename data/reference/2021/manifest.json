@@ -1,0 +1,820 @@
+{
+ "edition": "2021",
+ "description": "Scientific reference datasets of the storage-barrier complex analysis, computed in September 2021 (Python 3.9, geopandas 0.9, Shapely 1.7.1, GEOS 3.8) and stored as GeoPackage with geometries byte-identical (per-feature WKB) to the 2021 results. Coordinates are EPSG:31467 metres; Z = 0 where present.",
+ "crs_status": {
+  "stored": "CRS recorded with the 2021 result",
+  "assigned": "no CRS recorded with the 2021 result; EPSG:31467 assigned because the dataset was computed directly from EPSG:31467 inputs without reprojection, its bounds equal those of the input complexes, and its level areas sum exactly to the complex areas"
+ },
+ "datasets": [
+  {
+   "file": "speicherkataster_layers.gpkg",
+   "layer": "speicherkataster_layers",
+   "description": "Dissolved Speicher-Kataster layers, one row per (unit, colour class)",
+   "sha256": "fc7b8004ff03eed84b9ed49cdcc9e9773131ec59b9ca2a22180ebf2acfc700e6",
+   "n_features": 46,
+   "crs": "EPSG:31467",
+   "crs_status": "stored",
+   "identifier_columns": [
+    "Layer",
+    "Color"
+   ],
+   "columns": [
+    "Layer",
+    "Color",
+    "type"
+   ],
+   "features": [
+    {
+     "id": "SK_UnK_ObK|beige",
+     "area_native_m2": 17352600001.66299,
+     "area_epsg3035_m2": 17335411066.90441,
+     "valid_epsg3035": true,
+     "parts": 51,
+     "holes": 25,
+     "vertices": 27681,
+     "wkb_sha256": "cdd548ad25761123ed2a9a369b2d0e333336a96364a63e04350ce85a5f8ea7b9"
+    },
+    {
+     "id": "SK_UnK_ObK|pink",
+     "area_native_m2": 27263595932.3631,
+     "area_epsg3035_m2": 27251718865.765118,
+     "valid_epsg3035": true,
+     "parts": 33,
+     "holes": 48,
+     "vertices": 23348,
+     "wkb_sha256": "d35a706cf3b529fc0379bc7ea7ff7f9be86212335ea6c5150f8b955bc90e329c"
+    },
+    {
+     "id": "SK_UnK_ObK|kaki",
+     "area_native_m2": 20618639041.73208,
+     "area_epsg3035_m2": 20594163007.381226,
+     "valid_epsg3035": true,
+     "parts": 32,
+     "holes": 24,
+     "vertices": 22440,
+     "wkb_sha256": "bdc43912c0c6d6f608e871c0c3f6a49eab6fed174707c4fc89227202179d1e74"
+    },
+    {
+     "id": "SK_Zech|beige",
+     "area_native_m2": 7006232690.762189,
+     "area_epsg3035_m2": 7005076487.215867,
+     "valid_epsg3035": true,
+     "parts": 8,
+     "holes": 12,
+     "vertices": 8500,
+     "wkb_sha256": "bac1fd5ce8475b82bdff81ccb8997cb428c573dac002c49e38c58d6d91a1bf57"
+    },
+    {
+     "id": "SK_Zech|pink",
+     "area_native_m2": 6356373816.594501,
+     "area_epsg3035_m2": 6355273962.059558,
+     "valid_epsg3035": true,
+     "parts": 10,
+     "holes": 4,
+     "vertices": 6460,
+     "wkb_sha256": "d989fec887db63444eab5c0d7a4fc0d13ad14825d89db746df33b4a24c24d900"
+    },
+    {
+     "id": "SK_Zech|kaki",
+     "area_native_m2": 4014152137.7722917,
+     "area_epsg3035_m2": 4012537832.043136,
+     "valid_epsg3035": true,
+     "parts": 9,
+     "holes": 2,
+     "vertices": 3481,
+     "wkb_sha256": "3171758f5abe218c57ee4497fbc642b1a6a0f3d6518b7a5e121cc5a58fad7d76"
+    },
+    {
+     "id": "SK_Bunt|beige",
+     "area_native_m2": 35405524982.608025,
+     "area_epsg3035_m2": 35389738778.559265,
+     "valid_epsg3035": true,
+     "parts": 44,
+     "holes": 54,
+     "vertices": 41195,
+     "wkb_sha256": "75309cc84c80f17b798da951a78f93069fad7cb958d0a3203ebfa47caa723231"
+    },
+    {
+     "id": "SK_Bunt|pink",
+     "area_native_m2": 1964821399.5319264,
+     "area_epsg3035_m2": 1964235220.3026333,
+     "valid_epsg3035": true,
+     "parts": 43,
+     "holes": 2,
+     "vertices": 9614,
+     "wkb_sha256": "a35c74c64b32dfb6a54091c85e4befa9e28b182cfcf5180581d33f5c921fb67c"
+    },
+    {
+     "id": "SK_Bunt|kaki",
+     "area_native_m2": 112266128608.70717,
+     "area_epsg3035_m2": 112164447881.43259,
+     "valid_epsg3035": true,
+     "parts": 70,
+     "holes": 188,
+     "vertices": 70802,
+     "wkb_sha256": "258b9102571d9c24edc5bd7af8f32f2fbd36663ce3910a3a2a42a5da51ae798a"
+    },
+    {
+     "id": "SK_MJ|beige",
+     "area_native_m2": 15338882603.553942,
+     "area_epsg3035_m2": 15320695442.795712,
+     "valid_epsg3035": true,
+     "parts": 82,
+     "holes": 8,
+     "vertices": 33833,
+     "wkb_sha256": "128cfb51af1de54d630140c238d90db38a39f5781972e88a3658d0a73098cc55"
+    },
+    {
+     "id": "SK_MJ|pink",
+     "area_native_m2": 4903848520.812204,
+     "area_epsg3035_m2": 4899856970.761449,
+     "valid_epsg3035": true,
+     "parts": 72,
+     "holes": 0,
+     "vertices": 13829,
+     "wkb_sha256": "9b23836686a027068df8660af3e517ed44ab1344255b81d92491031c65c6163f"
+    },
+    {
+     "id": "SK_MJ|kaki",
+     "area_native_m2": 44220720343.34026,
+     "area_epsg3035_m2": 44189397175.14125,
+     "valid_epsg3035": true,
+     "parts": 61,
+     "holes": 53,
+     "vertices": 41812,
+     "wkb_sha256": "0977db5ea3427c79744e01236ea61d191f4fda8f7aa1db3255fc5924df07d7cd"
+    },
+    {
+     "id": "SK_MK|beige",
+     "area_native_m2": 1633597477.1177437,
+     "area_epsg3035_m2": 1633185712.136009,
+     "valid_epsg3035": true,
+     "parts": 9,
+     "holes": 3,
+     "vertices": 4470,
+     "wkb_sha256": "66b25838871b3beeb92d6d097e16320e69bb25dbe68dfdb4f8d90c38089ab051"
+    },
+    {
+     "id": "SK_MK|pink",
+     "area_native_m2": 3147414313.4539,
+     "area_epsg3035_m2": 3146218367.0811057,
+     "valid_epsg3035": true,
+     "parts": 6,
+     "holes": 2,
+     "vertices": 4756,
+     "wkb_sha256": "57a83cb11d62e959db03e189ecb86dd3abdc75810295ee36b3ca94b478af5ff9"
+    },
+    {
+     "id": "SK_MK|kaki",
+     "area_native_m2": 8193241136.885848,
+     "area_epsg3035_m2": 8191059467.016539,
+     "valid_epsg3035": true,
+     "parts": 3,
+     "holes": 0,
+     "vertices": 2665,
+     "wkb_sha256": "86d718090e3d2835cddfa667bc119b852bf24f08b6fd20c92287ee9a1e8ed5a6"
+    },
+    {
+     "id": "SK_Musch-Ob|beige",
+     "area_native_m2": 1031599465.0990278,
+     "area_epsg3035_m2": 1031457704.0834002,
+     "valid_epsg3035": true,
+     "parts": 14,
+     "holes": 1,
+     "vertices": 5285,
+     "wkb_sha256": "7746f2ab5e15a7d8178aa0b5a543768c7125a9a3e200b8dbc46b61c403dc0f42"
+    },
+    {
+     "id": "SK_Musch-Ob|pink",
+     "area_native_m2": 203746261.1674782,
+     "area_epsg3035_m2": 203718290.0054146,
+     "valid_epsg3035": true,
+     "parts": 2,
+     "holes": 0,
+     "vertices": 409,
+     "wkb_sha256": "8599738087321b87e94e8b19bc9ad80278cef531080aab97253fde4f6b67f9aa"
+    },
+    {
+     "id": "SK_Musch-Ob|kaki",
+     "area_native_m2": 8570663834.82116,
+     "area_epsg3035_m2": 8569827691.4768,
+     "valid_epsg3035": true,
+     "parts": 7,
+     "holes": 3,
+     "vertices": 8459,
+     "wkb_sha256": "21a2eeb1e5b744a944faa1bbdf2a0f33d691bee1d6a1d4b64f4abaebcc7dbd21"
+    },
+    {
+     "id": "SK_Musch-Unt_Mit|beige",
+     "area_native_m2": 943523378.1659889,
+     "area_epsg3035_m2": 943387017.4166491,
+     "valid_epsg3035": true,
+     "parts": 13,
+     "holes": 0,
+     "vertices": 5071,
+     "wkb_sha256": "310771d80d0a8bdb690a7111c6a9cc45778d3649ebcc92af59d66d8da6079c40"
+    },
+    {
+     "id": "SK_Musch-Unt_Mit|pink",
+     "area_native_m2": 136481885.49324736,
+     "area_epsg3035_m2": 136471424.30577496,
+     "valid_epsg3035": true,
+     "parts": 20,
+     "holes": 0,
+     "vertices": 2813,
+     "wkb_sha256": "bbec1a0b44f04180c3e3a9fcb1cec2282f26efd907a030cbe572f287634f9aea"
+    },
+    {
+     "id": "SK_Musch-Unt_Mit|kaki",
+     "area_native_m2": 7914527925.731597,
+     "area_epsg3035_m2": 7913748549.138369,
+     "valid_epsg3035": true,
+     "parts": 7,
+     "holes": 20,
+     "vertices": 11217,
+     "wkb_sha256": "0129fb7d513f395f7f01609eaf09b51fdab5dcaa6e9149d15268d9fd9327ab22"
+    },
+    {
+     "id": "SK_ObK-UJ|beige",
+     "area_native_m2": 18984487368.493755,
+     "area_epsg3035_m2": 18947327856.664246,
+     "valid_epsg3035": true,
+     "parts": 110,
+     "holes": 26,
+     "vertices": 36666,
+     "wkb_sha256": "1424046a7814404ba46e9a481b9f9ca84217da67259dd162ab7a64cccb1b45d7"
+    },
+    {
+     "id": "SK_ObK-UJ|pink",
+     "area_native_m2": 18296579300.71649,
+     "area_epsg3035_m2": 18292437116.07301,
+     "valid_epsg3035": true,
+     "parts": 107,
+     "holes": 13,
+     "vertices": 31638,
+     "wkb_sha256": "5af303311d4ef8bf56271897e3c4d96ef4da0b60c74ececb2e95f6006f696fe9"
+    },
+    {
+     "id": "SK_ObK-UJ|kaki",
+     "area_native_m2": 67351236798.453384,
+     "area_epsg3035_m2": 67300162305.97315,
+     "valid_epsg3035": true,
+     "parts": 56,
+     "holes": 147,
+     "vertices": 57308,
+     "wkb_sha256": "f5a39f85f9aa75c90302bb5f469e7e1fb761eca281eb1c6f7b0a8abdd24928b5"
+    },
+    {
+     "id": "SK_OJ|beige",
+     "area_native_m2": 7269800109.875089,
+     "area_epsg3035_m2": 7266717579.252385,
+     "valid_epsg3035": true,
+     "parts": 5,
+     "holes": 2,
+     "vertices": 7758,
+     "wkb_sha256": "994c17ab8191c75f63da0c0c63c11fda0f7781b95e97a5e5dc72c0c997c28a4b"
+    },
+    {
+     "id": "SK_OJ|kaki",
+     "area_native_m2": 18837227448.457848,
+     "area_epsg3035_m2": 18821127663.60844,
+     "valid_epsg3035": true,
+     "parts": 5,
+     "holes": 0,
+     "vertices": 4301,
+     "wkb_sha256": "fcef4d5e631713bca1a8874e8560a532a719cf1e38c77fc5ac5f4cb88c781528"
+    },
+    {
+     "id": "SK_Perm|beige",
+     "area_native_m2": 22779224812.485115,
+     "area_epsg3035_m2": 22770944935.668804,
+     "valid_epsg3035": true,
+     "parts": 33,
+     "holes": 12,
+     "vertices": 27705,
+     "wkb_sha256": "74e244b40f429f3655c2ed5ec8fefb44254646c7af6a663bb6fafffd8651ff03"
+    },
+    {
+     "id": "SK_Perm|pink",
+     "area_native_m2": 3477046506.8980584,
+     "area_epsg3035_m2": 3470586334.2544956,
+     "valid_epsg3035": true,
+     "parts": 45,
+     "holes": 0,
+     "vertices": 9012,
+     "wkb_sha256": "60a66d00667bfba33270faf080ba5d4c925fe0294ddcad178d05733400ef5f15"
+    },
+    {
+     "id": "SK_Perm|kaki",
+     "area_native_m2": 131964124451.32944,
+     "area_epsg3035_m2": 131853767387.07979,
+     "valid_epsg3035": true,
+     "parts": 66,
+     "holes": 17,
+     "vertices": 44456,
+     "wkb_sha256": "941d46e9daa33c87c170d771061b19e9ceb9c4abb8b9f5a4d7a83bbf2452be4c"
+    },
+    {
+     "id": "BK_Bunt|green",
+     "area_native_m2": 106759193992.36288,
+     "area_epsg3035_m2": 106662488421.4081,
+     "valid_epsg3035": true,
+     "parts": 49,
+     "holes": 187,
+     "vertices": 61773,
+     "wkb_sha256": "967c7df4d4daab5f4e809997bcb804d99f90015ca42e74fe946bb872ced52bb7"
+    },
+    {
+     "id": "BK_Bunt|red",
+     "area_native_m2": 29018592231.077286,
+     "area_epsg3035_m2": 29003845403.16915,
+     "valid_epsg3035": true,
+     "parts": 68,
+     "holes": 63,
+     "vertices": 52296,
+     "wkb_sha256": "a61b9087cf744fb37dfbe5bf015e1f4806c9af250dc3355b14857925794a4692"
+    },
+    {
+     "id": "BK_Kreide|green",
+     "area_native_m2": 49714315632.8938,
+     "area_epsg3035_m2": 49698500652.147964,
+     "valid_epsg3035": true,
+     "parts": 42,
+     "holes": 134,
+     "vertices": 46433,
+     "wkb_sha256": "9be32b00ad67abef15a58f58677ecb6ea4e9805f3a0d148453faafd27b7a300e"
+    },
+    {
+     "id": "BK_Kreide|red",
+     "area_native_m2": 47952781162.63863,
+     "area_epsg3035_m2": 47879919528.53555,
+     "valid_epsg3035": true,
+     "parts": 165,
+     "holes": 50,
+     "vertices": 59296,
+     "wkb_sha256": "1ff68a10ab9483a2959673e99fc316e296392afaba31850c3b4401c600b95a69"
+    },
+    {
+     "id": "BK_MK|green",
+     "area_native_m2": 6090287824.049389,
+     "area_epsg3035_m2": 6089498694.7681,
+     "valid_epsg3035": true,
+     "parts": 3,
+     "holes": 0,
+     "vertices": 2593,
+     "wkb_sha256": "a56c1ee0b6638406da3bef25440e1340935038a6726ccbb9adac493fe12f9764"
+    },
+    {
+     "id": "BK_MK|red",
+     "area_native_m2": 6014583278.249083,
+     "area_epsg3035_m2": 6012160646.721347,
+     "valid_epsg3035": true,
+     "parts": 8,
+     "holes": 2,
+     "vertices": 8288,
+     "wkb_sha256": "8b798058a87c8feaae573ab1fd59f7b4d4b455b30d6ba4d5e9a23b76fe268d3e"
+    },
+    {
+     "id": "BK_Musch|green",
+     "area_native_m2": 6932084227.523396,
+     "area_epsg3035_m2": 6931500272.409062,
+     "valid_epsg3035": true,
+     "parts": 9,
+     "holes": 20,
+     "vertices": 12975,
+     "wkb_sha256": "83b456a158251a60287b0d1926bafe54e7c9df8d3c96f0dce5d262db9537c647"
+    },
+    {
+     "id": "BK_Musch|red",
+     "area_native_m2": 977574590.0884385,
+     "area_epsg3035_m2": 977445790.7144734,
+     "valid_epsg3035": true,
+     "parts": 36,
+     "holes": 1,
+     "vertices": 8148,
+     "wkb_sha256": "0739459b79123ba3d974d7e18bbe81240299c2f88061e87ec77fe4e789272689"
+    },
+    {
+     "id": "BK_Rot|green",
+     "area_native_m2": 6608326723.605556,
+     "area_epsg3035_m2": 6606694616.59653,
+     "valid_epsg3035": true,
+     "parts": 1,
+     "holes": 0,
+     "vertices": 1610,
+     "wkb_sha256": "5b48c63f046e32128dcb6a4fdc0bffe542d4e1bac512d3093ffe72c449c995b1"
+    },
+    {
+     "id": "BK_Rot|red",
+     "area_native_m2": 1606432919.1051893,
+     "area_epsg3035_m2": 1606263254.3505032,
+     "valid_epsg3035": true,
+     "parts": 1,
+     "holes": 0,
+     "vertices": 576,
+     "wkb_sha256": "1abaaef44b0a1813c0c7af2688727df98591cddd407411765d9cc7c70128e95d"
+    },
+    {
+     "id": "BK_U-MK|red",
+     "area_native_m2": 4412820441.885676,
+     "area_epsg3035_m2": 4411086787.177323,
+     "valid_epsg3035": true,
+     "parts": 1,
+     "holes": 0,
+     "vertices": 1132,
+     "wkb_sha256": "315402d1aa0be546d132e98ca4d2005a119e30fdbb94fc8009f21b6d524f7df6"
+    },
+    {
+     "id": "BK_UnJ-UnMJ|green",
+     "area_native_m2": 72809106229.38612,
+     "area_epsg3035_m2": 72763611262.81914,
+     "valid_epsg3035": true,
+     "parts": 62,
+     "holes": 123,
+     "vertices": 63199,
+     "wkb_sha256": "efda4e6eb3bb0819fc28c5bd429299039f611787a0dbe64e7c54d9c08f87c2ab"
+    },
+    {
+     "id": "BK_UnJ-UnMJ|red",
+     "area_native_m2": 21182783488.141388,
+     "area_epsg3035_m2": 21155893261.521114,
+     "valid_epsg3035": true,
+     "parts": 199,
+     "holes": 16,
+     "vertices": 55148,
+     "wkb_sha256": "2785ecedca4a7127be6d6166a9c004585d723ae68c6dc7606dc4d051578d1f40"
+    },
+    {
+     "id": "BK_Zech|green",
+     "area_native_m2": 144696837405.20447,
+     "area_epsg3035_m2": 144575303240.46487,
+     "valid_epsg3035": true,
+     "parts": 51,
+     "holes": 19,
+     "vertices": 40569,
+     "wkb_sha256": "6e218da08fefca72dba9ad047df34e89b6cb6a9307509998c25131630107358d"
+    },
+    {
+     "id": "BK_Zech|red",
+     "area_native_m2": 30037030505.92497,
+     "area_epsg3035_m2": 30024498569.17763,
+     "valid_epsg3035": true,
+     "parts": 34,
+     "holes": 14,
+     "vertices": 32004,
+     "wkb_sha256": "9eed52257b34787f4f1d2ca7cab5bd3d91041840cd68234eaebb4356ddd6bfe9"
+    },
+    {
+     "id": "BK-ObMJ-ObJ|green",
+     "area_native_m2": 6777456866.895872,
+     "area_epsg3035_m2": 6774492323.181764,
+     "valid_epsg3035": true,
+     "parts": 6,
+     "holes": 0,
+     "vertices": 3774,
+     "wkb_sha256": "884e356a18851b590de0271b882541d07db59d37a74854544948197f0a825252"
+    },
+    {
+     "id": "BK-ObMJ-ObJ|red",
+     "area_native_m2": 14054928042.007633,
+     "area_epsg3035_m2": 14047925440.77939,
+     "valid_epsg3035": true,
+     "parts": 6,
+     "holes": 3,
+     "vertices": 8817,
+     "wkb_sha256": "f232ffdf8e02b76ca36a2ef1c85887c5087a1e7a1677018f5fbbf9ae1e8a7818"
+    }
+   ]
+  },
+  {
+   "file": "Permanent_SBKs.gpkg",
+   "layer": "Permanent_SBKs",
+   "description": "Permanent storage-barrier complexes SBK1-SBK9 (green barrier ∩ kaki storage)",
+   "sha256": "83cb8d3930587cb42aa4cbd536486b006a3bb05d0d710d7ff0a028b9d595fdd4",
+   "n_features": 9,
+   "crs": "EPSG:31467",
+   "crs_status": "stored",
+   "identifier_columns": [
+    "name",
+    "SK",
+    "BK"
+   ],
+   "columns": [
+    "source_row",
+    "name",
+    "SK",
+    "BK"
+   ],
+   "features": [
+    {
+     "id": "SBK1|SK_Perm|BK_Rot",
+     "area_native_m2": 3299243494.952148,
+     "area_epsg3035_m2": 3298340280.41871,
+     "valid_epsg3035": true,
+     "parts": 5,
+     "holes": 0,
+     "vertices": 3198,
+     "wkb_sha256": "24020d99d358852172360fef50fb0622bc2eb16708eebf56a3cecc09394b52c7"
+    },
+    {
+     "id": "SBK2|SK_Perm|BK_Zech",
+     "area_native_m2": 122273378735.8349,
+     "area_epsg3035_m2": 122165950155.13432,
+     "valid_epsg3035": true,
+     "parts": 62,
+     "holes": 14,
+     "vertices": 35523,
+     "wkb_sha256": "9cf69af757d0cd28cc262a0e30c36161a2fcc986b97a46b5515ff86c5a9e7970"
+    },
+    {
+     "id": "SBK3|SK_Zech|BK_Zech",
+     "area_native_m2": 3989608638.9613137,
+     "area_epsg3035_m2": 3987996965.3449297,
+     "valid_epsg3035": true,
+     "parts": 9,
+     "holes": 2,
+     "vertices": 3476,
+     "wkb_sha256": "5341ce017e85804f4f6ba9c5400bd88e7a49a0f7829f8053e73ade29bf8336b4"
+    },
+    {
+     "id": "SBK4|SK_Bunt|BK_Bunt",
+     "area_native_m2": 104630279981.54572,
+     "area_epsg3035_m2": 104534651571.00217,
+     "valid_epsg3035": true,
+     "parts": 63,
+     "holes": 177,
+     "vertices": 66661,
+     "wkb_sha256": "593bb9be1734ccd0dd54dc6b36e2ed0c8169d2d7420f5fdcd03aa10eacc32ab3"
+    },
+    {
+     "id": "SBK5|SK_Bunt/SK_Musch-Unt_Mit|BK_Musch",
+     "area_native_m2": 6770561468.269538,
+     "area_epsg3035_m2": 6769993478.823427,
+     "valid_epsg3035": true,
+     "parts": 13,
+     "holes": 19,
+     "vertices": 13127,
+     "wkb_sha256": "8cfc4b497fcb9f1fd329971e50fb3acb9bbd75662573328cf646c439ccad3c97"
+    },
+    {
+     "id": "SBK6|SK_MK|BK_MK",
+     "area_native_m2": 4546201024.65049,
+     "area_epsg3035_m2": 4545460235.732597,
+     "valid_epsg3035": true,
+     "parts": 3,
+     "holes": 0,
+     "vertices": 2092,
+     "wkb_sha256": "305e1031fa30d7e99b814f5f554deb0cb1da671e8f305f7614a901f72949af8d"
+    },
+    {
+     "id": "SBK7|SK_ObK-UJ|BK_UnJ-UnMJ",
+     "area_native_m2": 54151440927.03311,
+     "area_epsg3035_m2": 54112642580.75493,
+     "valid_epsg3035": true,
+     "parts": 67,
+     "holes": 120,
+     "vertices": 59570,
+     "wkb_sha256": "c8bd41b157f004b94a6f0ffabf4a946fa88e3b0529704421cb5473fa6b961fd5"
+    },
+    {
+     "id": "SBK8|SK_MJ|BK-ObMJ-ObJ",
+     "area_native_m2": 5568411632.406962,
+     "area_epsg3035_m2": 5566770590.303938,
+     "valid_epsg3035": true,
+     "parts": 8,
+     "holes": 0,
+     "vertices": 3691,
+     "wkb_sha256": "f97e2a3c292b970b04c4e40ae5ca7299ded062b21e3fa4e2967f5122b114fac4"
+    },
+    {
+     "id": "SBK9|SK_MJ/SK_OJ/SK_UnK_ObK|BK_Kreide",
+     "area_native_m2": 22354913879.42777,
+     "area_epsg3035_m2": 22342244584.39238,
+     "valid_epsg3035": true,
+     "parts": 46,
+     "holes": 41,
+     "vertices": 29365,
+     "wkb_sha256": "84d883dc85da00f65acf351760f0beea6971e96c5ba040d3b84a608ce37f15b6"
+    }
+   ]
+  },
+  {
+   "file": "Temporary_SBKs.gpkg",
+   "layer": "Temporary_SBKs",
+   "description": "Temporary storage-barrier complexes SBK1-SBK9 (red barrier ∩ beige storage)",
+   "sha256": "510ea6006589a8103d6ba81023f58628e0a38e72a69a62def419ef25f7e3cc36",
+   "n_features": 9,
+   "crs": "EPSG:31467",
+   "crs_status": "stored",
+   "identifier_columns": [
+    "name",
+    "SK",
+    "BK"
+   ],
+   "columns": [
+    "source_row",
+    "name",
+    "SK",
+    "BK"
+   ],
+   "features": [
+    {
+     "id": "SBK1|SK_Perm|BK_Rot",
+     "area_native_m2": 1569539082.0109005,
+     "area_epsg3035_m2": 1569371751.8756013,
+     "valid_epsg3035": true,
+     "parts": 1,
+     "holes": 0,
+     "vertices": 683,
+     "wkb_sha256": "4145e20cc64fddd63b97467b3cdc31fe88a57d45da054c5c132b76f09d6a6600"
+    },
+    {
+     "id": "SBK2|SK_Perm|BK_Zech",
+     "area_native_m2": 12897811464.302277,
+     "area_epsg3035_m2": 12892450040.82832,
+     "valid_epsg3035": true,
+     "parts": 23,
+     "holes": 12,
+     "vertices": 19445,
+     "wkb_sha256": "8d501c3d7292cbc8fc0b9c0add5bcbf6d5590cb1cbd394dead122b0d31bec30e"
+    },
+    {
+     "id": "SBK3|SK_Zech|BK_Zech",
+     "area_native_m2": 5617733439.672461,
+     "area_epsg3035_m2": 5616986058.318752,
+     "valid_epsg3035": true,
+     "parts": 11,
+     "holes": 8,
+     "vertices": 7286,
+     "wkb_sha256": "e90e21a328b76a1501d61fb4bd0d346e10158ca5f0edadb9d0d3634de10adb3c"
+    },
+    {
+     "id": "SBK4|SK_Bunt|BK_Bunt",
+     "area_native_m2": 25677290457.01688,
+     "area_epsg3035_m2": 25667451162.895252,
+     "valid_epsg3035": true,
+     "parts": 48,
+     "holes": 54,
+     "vertices": 43571,
+     "wkb_sha256": "7e870266be2d89aabe26ed68f2ba43a0ee79b4a6881a56278a8fd3df4f346eff"
+    },
+    {
+     "id": "SBK5|SK_Bunt/SK_Musch-Unt_Mit|BK_Musch",
+     "area_native_m2": 638972190.8187553,
+     "area_epsg3035_m2": 638879683.1702722,
+     "valid_epsg3035": true,
+     "parts": 13,
+     "holes": 1,
+     "vertices": 4005,
+     "wkb_sha256": "b81b90c1f0dd2dcca7a46ad44cafdb3d038af0ecb58f3c545cc194d5c0c52c5a"
+    },
+    {
+     "id": "SBK6|SK_MK|BK_MK",
+     "area_native_m2": 1521593048.398692,
+     "area_epsg3035_m2": 1521217999.6074,
+     "valid_epsg3035": true,
+     "parts": 9,
+     "holes": 1,
+     "vertices": 4347,
+     "wkb_sha256": "5fd4a08149518435588d4f27943ca4b5745c052e97daac5c1706622869325063"
+    },
+    {
+     "id": "SBK7|SK_ObK-UJ|BK_UnJ-UnMJ",
+     "area_native_m2": 9456344893.651966,
+     "area_epsg3035_m2": 9439977358.542141,
+     "valid_epsg3035": true,
+     "parts": 115,
+     "holes": 10,
+     "vertices": 30104,
+     "wkb_sha256": "f9ae9a9ce0558be5458d1c8924daa36daa33ab456b3763479446df12320ce484"
+    },
+    {
+     "id": "SBK8|SK_MJ|BK-ObMJ-ObJ",
+     "area_native_m2": 3642187262.2630224,
+     "area_epsg3035_m2": 3641136790.4584184,
+     "valid_epsg3035": true,
+     "parts": 6,
+     "holes": 1,
+     "vertices": 6888,
+     "wkb_sha256": "bd49ebfa532e123427fec7e6cb46d46337ad3f39cadb571d07f8df587badeebe"
+    },
+    {
+     "id": "SBK9|SK_MJ/SK_OJ/SK_UnK_ObK|BK_Kreide",
+     "area_native_m2": 14200616178.964672,
+     "area_epsg3035_m2": 14182554827.463366,
+     "valid_epsg3035": true,
+     "parts": 87,
+     "holes": 23,
+     "vertices": 31449,
+     "wkb_sha256": "c2e36e8a2d4ce07b8b5dde7448d1327020347098385941a0a8f3eda128ba718d"
+    }
+   ]
+  },
+  {
+   "file": "Permanent_SBK_overlap.gpkg",
+   "layer": "Permanent_SBK_overlap",
+   "description": "Cumulative overlap of permanent complexes; row 'layer' = k means at least k+1 complexes",
+   "sha256": "cd294a30bc5cfc5706092332e6e7cba18d30e4a888b4eb03fa021e909ac7a086",
+   "n_features": 4,
+   "crs": "EPSG:31467",
+   "crs_status": "assigned",
+   "identifier_columns": [
+    "layer"
+   ],
+   "columns": [
+    "source_row",
+    "layer"
+   ],
+   "features": [
+    {
+     "id": "0",
+     "area_native_m2": 156091195679.20856,
+     "area_epsg3035_m2": 155963384931.6992,
+     "valid_epsg3035": true,
+     "parts": 81,
+     "holes": 34,
+     "vertices": 55269,
+     "wkb_sha256": "3dfd91d5101609ece3359c5bb6355749af668665d5eb29feb4969694cf4312d3"
+    },
+    {
+     "id": "1",
+     "area_native_m2": 107748391665.69162,
+     "area_epsg3035_m2": 107655624080.68394,
+     "valid_epsg3035": true,
+     "parts": 88,
+     "holes": 198,
+     "vertices": 72431,
+     "wkb_sha256": "78d01aec0103edfde08986502ef84bfe14c4d9a932cee07d2ea8d2e7f8ad51cf"
+    },
+    {
+     "id": "2",
+     "area_native_m2": 52731495471.8714,
+     "area_epsg3035_m2": 52693670821.82369,
+     "valid_epsg3035": false,
+     "parts": 95,
+     "holes": 148,
+     "vertices": 70261,
+     "wkb_sha256": "03340f9478ad5eecc878222df5ad81e815f7f618c750f3efd4b384cbe7561783"
+    },
+    {
+     "id": "3",
+     "area_native_m2": 11012956966.307816,
+     "area_epsg3035_m2": 11011370486.51257,
+     "valid_epsg3035": true,
+     "parts": 47,
+     "holes": 28,
+     "vertices": 23547,
+     "wkb_sha256": "d4d87084e3b90375a28e975bead2f94e49b3864781db4962d07ca9931e0f5e92"
+    }
+   ]
+  },
+  {
+   "file": "Temporary_SBK_overlap.gpkg",
+   "layer": "Temporary_SBK_overlap",
+   "description": "Cumulative overlap of temporary complexes; row 'layer' = k means at least k+1 complexes",
+   "sha256": "367c7b9ac0f462725679fff55e19ffa23aa6a6a7b36ca95e8829863914e942d4",
+   "n_features": 3,
+   "crs": "EPSG:31467",
+   "crs_status": "assigned",
+   "identifier_columns": [
+    "layer"
+   ],
+   "columns": [
+    "source_row",
+    "layer"
+   ],
+   "features": [
+    {
+     "id": "0",
+     "area_native_m2": 63587741623.43858,
+     "area_epsg3035_m2": 63542214140.548485,
+     "valid_epsg3035": true,
+     "parts": 175,
+     "holes": 116,
+     "vertices": 101453,
+     "wkb_sha256": "9da668cb90cddc98feb3ec70697b3861f72a5ff55154882d722d779a52d5ba26"
+    },
+    {
+     "id": "1",
+     "area_native_m2": 10993978487.75492,
+     "area_epsg3035_m2": 10987494282.789814,
+     "valid_epsg3035": true,
+     "parts": 162,
+     "holes": 47,
+     "vertices": 41313,
+     "wkb_sha256": "7dbfcef97c9f5068f57620f54712af3fbb856a7e4ed4617aeeca7e7d975e15c4"
+    },
+    {
+     "id": "2",
+     "area_native_m2": 640367905.90588,
+     "area_epsg3035_m2": 640317356.8745043,
+     "valid_epsg3035": true,
+     "parts": 33,
+     "holes": 4,
+     "vertices": 6512,
+     "wkb_sha256": "4fcf89cf8584e06411809fd566a7f0bfb0db42b78ee51933cd6bf57fe314db9f"
+    }
+   ]
+  }
+ ]
+}

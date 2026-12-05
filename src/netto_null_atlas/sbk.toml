@@ -1,0 +1,130 @@
+# Geological definitions of the storage-barrier complexes (SBK, Speicher-Barriere-Komplexe).
+#
+# Source: Müller, C. & Reinhold, K. (eds.) (2011): Geologische Charakterisierung tiefliegender
+# Speicher- und Barrierehorizonte in Deutschland – Speicher-Kataster Deutschland.
+# Schriftenr. dt. Ges. Geowiss., Heft 74, Hannover. ISSN 1860-1782.
+#
+# Changing any value in this file changes the scientific result. The regression tests compare
+# against reference datasets produced with exactly these definitions.
+
+# Coordinate reference systems.
+[crs]
+# DHDN / 3-degree Gauss-Krüger zone 3. All geometric operations are performed in this CRS.
+# Input layers without a declared CRS are assigned this CRS; a declared CRS must identify as it.
+analysis = "EPSG:31467"
+# ETRS89-extended / LAEA Europe. Equal-area projection used only for reporting areas.
+area_reporting = "EPSG:3035"
+
+# Geological units mapped in the Speicher-Kataster. Each unit is digitised as one shapefile per
+# colour class, named "<unit>_<file code>.shp". Order defines the order of the layer table.
+[units]
+storage = [
+    "SK_UnK_ObK",
+    "SK_Zech",
+    "SK_Bunt",
+    "SK_MJ",
+    "SK_MK",
+    "SK_Musch-Ob",
+    "SK_Musch-Unt_Mit",
+    "SK_ObK-UJ",
+    "SK_OJ",
+    "SK_Perm",
+]
+barrier = [
+    "BK_Bunt",
+    "BK_Kreide",
+    "BK_MK",
+    "BK_Musch",
+    "BK_Rot",
+    "BK_U-MK",
+    "BK_UnJ-UnMJ",
+    "BK_Zech",
+    "BK-ObMJ-ObJ",
+]
+
+# Map colour classes of the Speicher-Kataster. Order defines the order within each unit.
+# A unit may lack a colour class; absent files are skipped.
+[[classes.storage]]
+colour = "beige"
+file_code = "bei"
+description = "thick storage horizon (> 10 m), depth < 800 m"
+
+[[classes.storage]]
+colour = "pink"
+file_code = "pi"
+description = "thin storage horizon (< 10 m), depth not considered"
+
+[[classes.storage]]
+colour = "kaki"
+file_code = "ka"
+description = "thick storage horizon (> 10 m), depth > 800 m"
+
+[[classes.barrier]]
+colour = "green"
+file_code = "dgr"
+description = "thick barrier horizon (> 20 m), depth > 800 m"
+
+[[classes.barrier]]
+colour = "red"
+file_code = "dr"
+description = "thin barrier horizon (< 20 m) and/or depth < 800 m"
+
+# Storage classes: which barrier colour is combined with which storage colour.
+[[storage_types]]
+name = "Permanent"
+barrier_colour = "green"
+storage_colour = "kaki"
+description = "thick barrier ∩ thick storage, both deeper than 800 m (Speicher-Kataster definition)"
+
+[[storage_types]]
+name = "Temporary"
+barrier_colour = "red"
+storage_colour = "beige"
+description = "thin and/or shallow barrier ∩ thick storage shallower than 800 m"
+
+# Storage-barrier complexes. Where several storage units are listed, their union forms the
+# storage complex. Identifiers are stable and used to match features in validation.
+[[complexes]]
+id = "SBK1"
+storage = ["SK_Perm"]
+barrier = "BK_Rot"
+
+[[complexes]]
+id = "SBK2"
+storage = ["SK_Perm"]
+barrier = "BK_Zech"
+
+[[complexes]]
+id = "SBK3"
+storage = ["SK_Zech"]
+barrier = "BK_Zech"
+
+[[complexes]]
+id = "SBK4"
+storage = ["SK_Bunt"]
+barrier = "BK_Bunt"
+
+[[complexes]]
+id = "SBK5"
+storage = ["SK_Bunt", "SK_Musch-Unt_Mit"]
+barrier = "BK_Musch"
+
+[[complexes]]
+id = "SBK6"
+storage = ["SK_MK"]
+barrier = "BK_MK"
+
+[[complexes]]
+id = "SBK7"
+storage = ["SK_ObK-UJ"]
+barrier = "BK_UnJ-UnMJ"
+
+[[complexes]]
+id = "SBK8"
+storage = ["SK_MJ"]
+barrier = "BK-ObMJ-ObJ"
+
+[[complexes]]
+id = "SBK9"
+storage = ["SK_MJ", "SK_OJ", "SK_UnK_ObK"]
+barrier = "BK_Kreide"

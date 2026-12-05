@@ -89,10 +89,10 @@ In `combined_footprints`, the overlap of both types is brown. The atlas style ha
 
 Every figure carries this attribution:
 
-> Complexes derived from the BGR Speicher-Kataster Deutschland (Müller & Reinhold 2011).
-> Boundaries: VG2500 © BKG (2025) dl-de/by-2-0, data modified; sources: https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_vg_nuts.pdf
+> Storage-barrier complexes derived from the BGR Speicher-Kataster Deutschland (Müller & Reinhold, 2011).
+> Boundaries: VG2500 © BKG (2025), dl-de/by-2-0, data modified.
 
-"Data modified" is the modification notice required by dl-de/by-2-0. It applies because the boundaries are reprojected and selected.
+"Data modified" is the modification notice required by dl-de/by-2-0. It applies because the boundaries are reprojected and selected. The full references, source URLs and licence terms are in [data_provenance.md](data_provenance.md).
 
 ## Limitations
 

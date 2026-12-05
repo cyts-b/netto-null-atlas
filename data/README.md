@@ -15,7 +15,7 @@ data/
 
 ## Geological input and reference datasets
 
-These files are tracked in this private repository. Their redistribution terms have not yet been confirmed by BGR (see `docs/data_provenance.md`), so the repository must not be made public before that.
+These files are required to run and validate the workflow. Their provenance and status are documented in `docs/data_provenance.md`.
 
 ### `raw/speicherkataster/`
 

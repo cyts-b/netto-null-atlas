@@ -2,7 +2,7 @@
 
 Runs the complete workflow through the command-line interface into a temporary directory and
 compares every product with its reference dataset using the criteria in
-`netto_null_atlas.validation`. Skipped when the restricted input or reference data are absent.
+`netto_null_atlas.validation`. Skipped when the input or reference data are absent.
 """
 
 from __future__ import annotations
@@ -52,7 +52,7 @@ DATA_AVAILABLE = (
 # is an error instead of a skip.
 if os.environ.get("NETTO_NULL_ATLAS_FULL_VALIDATION") == "1" and not DATA_AVAILABLE:
     pytest.fail(
-        f"NETTO_NULL_ATLAS_FULL_VALIDATION=1 but the restricted input or reference datasets "
+        f"NETTO_NULL_ATLAS_FULL_VALIDATION=1 but the input or reference datasets "
         f"are missing under {DATA_DIR}",
         pytrace=False,
     )
@@ -61,7 +61,7 @@ pytestmark = [
     pytest.mark.regression,
     pytest.mark.skipif(
         not DATA_AVAILABLE,
-        reason="restricted Speicher-Kataster or reference datasets not available locally",
+        reason="Speicher-Kataster input or reference datasets not available locally",
     ),
 ]
 

@@ -33,13 +33,12 @@ STYLES = ("atlas", "publication")
 FORMATS = ("png", "pdf", "svg")
 DEFAULT_DISPLAY_CRS = "EPSG:31467"
 
+# Full source references and licence details are in docs/data_provenance.md.
 ATTRIBUTION_BGR = (
-    "Complexes derived from the BGR Speicher-Kataster Deutschland (Müller & Reinhold 2011)."
+    "Storage-barrier complexes derived from the BGR Speicher-Kataster Deutschland "
+    "(Müller & Reinhold, 2011)."
 )
-ATTRIBUTION_BKG = (
-    "Boundaries: VG2500 © BKG (2025) dl-de/by-2-0, data modified; sources:\n"
-    "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_vg_nuts.pdf"
-)
+ATTRIBUTION_BKG = "Boundaries: VG2500 © BKG (2025), dl-de/by-2-0, data modified."
 
 # VG2500: national land area (GF = 9 excludes Lake Constance and coastal waters) and the line
 # layer, in which AGZ = 2 marks state (Land) boundaries.

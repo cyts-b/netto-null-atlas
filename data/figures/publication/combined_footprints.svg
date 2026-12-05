@@ -249928,9 +249928,8 @@ z
    <text style="font-size: 6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #444444" x="39.6" y="449.881881" transform="rotate(-0 39.6 449.881881)">Permanent: storage and barrier &gt; 800 m; Temporary: storage &lt; 800 m</text>
   </g>
   <g id="text_17">
-   <text style="font-size: 5px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(14.4 466.692975)">Complexes derived from the BGR Speicher-Kataster Deutschland (Müller &amp; Reinhold 2011).</text>
-   <text style="font-size: 5px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(14.4 473.192975)">Boundaries: VG2500 © BKG (2025) dl-de/by-2-0, data modified; sources:</text>
-   <text style="font-size: 5px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(14.4 479.623443)">https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_vg_nuts.pdf</text>
+   <text style="font-size: 5px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(14.4 473.192975)">Storage-barrier complexes derived from the BGR Speicher-Kataster Deutschland (Müller &amp; Reinhold, 2011).</text>
+   <text style="font-size: 5px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(14.4 479.692975)">Boundaries: VG2500 © BKG (2025), dl-de/by-2-0, data modified.</text>
   </g>
  </g>
  <defs>

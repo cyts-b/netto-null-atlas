@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+type: software
+title: "Netto-Null Atlas: storage-barrier complexes in Germany"
+abstract: >-
+  Storage-barrier complexes (Speicher-Barriere-Komplexe) for permanent and
+  temporary underground storage in Germany, derived from the digitised
+  Speicher-Kataster Deutschland, with their cumulative spatial overlap, area
+  reporting, validation against reference datasets and map figures.
+authors:
+  - family-names: Yeates
+    given-names: Christopher
+version: 0.1.0
+keywords:
+  - storage-barrier complex
+  - underground storage
+  - Speicher-Kataster
+  - Germany
+  - geology
+references:
+  - type: book
+    title: "Geologische Charakterisierung tiefliegender Speicher- und Barrierehorizonte in Deutschland – Speicher-Kataster Deutschland"
+    authors:
+      - family-names: Müller
+        given-names: C.
+      - family-names: Reinhold
+        given-names: K.
+    editors:
+      - family-names: Müller
+        given-names: C.
+      - family-names: Reinhold
+        given-names: K.
+    year: 2011
+    collection-title: "Schriftenreihe der Deutschen Gesellschaft für Geowissenschaften"
+    issue: "74"
+    issn: "1860-1782"

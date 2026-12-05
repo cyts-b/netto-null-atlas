@@ -243243,9 +243243,8 @@ L 128.579344 39.978171
    </g>
   </g>
   <g id="text_4">
-   <text style="font-size: 5px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(14.4 472.819213)">Complexes derived from the BGR Speicher-Kataster Deutschland (Müller &amp; Reinhold 2011).</text>
-   <text style="font-size: 5px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(14.4 479.319213)">Boundaries: VG2500 © BKG (2025) dl-de/by-2-0, data modified; sources:</text>
-   <text style="font-size: 5px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(14.4 485.749682)">https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_vg_nuts.pdf</text>
+   <text style="font-size: 5px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(14.4 479.319213)">Storage-barrier complexes derived from the BGR Speicher-Kataster Deutschland (Müller &amp; Reinhold, 2011).</text>
+   <text style="font-size: 5px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(14.4 485.819213)">Boundaries: VG2500 © BKG (2025), dl-de/by-2-0, data modified.</text>
   </g>
  </g>
  <defs>

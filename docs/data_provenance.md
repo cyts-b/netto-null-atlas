@@ -1,4 +1,4 @@
-# Data provenance and licensing
+# Data provenance
 
 ## 1. Kinds of information
 
@@ -73,12 +73,7 @@ The geometries were not modified when the CRS was declared.
   - On web pages, link "BKG" to <https://www.bkg.bund.de> and "dl-de/by-2-0" to <https://www.govdata.de/dl-de/by-2-0>.
   - Add a modification notice ("Daten verändert") where reprojected or selected data are shown. The figures of this package use the English wording "data modified"; see `docs/figures.md`.
 
-## 5. Availability and licensing status
+## 5. Licences and attribution
 
-| Item | Status |
-|---|---|
-| Digitised Speicher-Kataster shapefiles | Derived from copyrighted BGR publication and map content; redistribution terms not yet confirmed by BGR. Tracked in this private repository |
-| Reference GeoPackages, generated outputs and figures | Inherit the status of the shapefiles. Reference GeoPackages and figures are tracked in this private repository |
-| `data/reference/2021/manifest.json` | Checksums and summary metrics; tracked |
-| BKG VG2500 | Open licence (dl-de/by-2-0); tracked in Git with attribution |
-| Software | No licence applied yet. MIT is intended, pending confirmation of ownership and release rights by GFZ Helmholtz Centre for Geosciences |
+- **Speicher-Kataster Deutschland:** © BGR and the state geological surveys. The digitised layers, the reference datasets, the outputs of this package and its figures are derived from it and cite Müller & Reinhold (2011).
+- **BKG VG2500:** Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0), with the attribution given in §4.

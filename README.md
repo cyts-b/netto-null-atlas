@@ -145,10 +145,14 @@ uv run ruff check . && uv run ruff format --check .
 
 See [data/README.md](data/README.md) for the expected input files.
 
+## Software authorship
+
+Christopher Yeates developed the scientific analysis and software for Netto-Null Atlas. Cite the software using [CITATION.cff](CITATION.cff).
+
 ## References and data attribution
 
 - Müller, C. & Reinhold, K. (eds.) (2011): *Geologische Charakterisierung tiefliegender Speicher- und Barrierehorizonte in Deutschland – Speicher-Kataster Deutschland.* Schriftenr. dt. Ges. Geowiss., Heft 74, Hannover. ISSN 1860-1782.
 - Speicher-Kataster Deutschland: © BGR and the state geological surveys. The input layers were digitised from its map application.
 - Administrative boundaries: VG2500 © BKG (2025), dl-de/by-2-0, data modified. Data sources: <https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_vg_nuts.pdf>
 
-Data provenance and licences are documented in [docs/data_provenance.md](docs/data_provenance.md). Please cite this software using [CITATION.cff](CITATION.cff).
+Data provenance and licences are documented in [docs/data_provenance.md](docs/data_provenance.md).
